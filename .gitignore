@@ -1,0 +1,88 @@
+# Configuration des clés API
+.env
+.env.local
+.env.production
+
+# Fichiers de logs
+logs/
+*.log
+
+# Fichiers de sortie (exclure seulement les métadonnées sensibles)
+output/*.json
+output/newsletter_metadata_*.json
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environnements virtuels
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Fichiers temporaires
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Fichiers de test
+.coverage
+.pytest_cache/
+.tox/
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Fichiers de configuration locaux
+config.local.py
+settings.local.py
+
+# Fichiers de données sensibles
+data/
+*.csv
+*.xlsx
+*.xls
+
+# Fichiers de sauvegarde
+*.bak
+*.backup
+*.old 
